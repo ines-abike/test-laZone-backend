@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "enrollements",
+  "info": {
+    "singularName": "enrollement",
+    "pluralName": "enrollements",
+    "displayName": "Enrollement"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "AcademicYear": {
+      "type": "biginteger"
+    },
+    "Class": {
+      "type": "string"
+    },
+    "Payments": {
+      "type": "biginteger"
+    },
+    "student": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::student.student",
+      "inversedBy": "enrollements"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "students",
+  "info": {
+    "singularName": "student",
+    "pluralName": "students",
+    "displayName": "Student"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "birthday": {
+      "type": "date"
+    },
+    "firstname": {
+      "type": "string"
+    },
+    "lastname": {
+      "type": "string"
+    },
+    "age": {
+      "type": "string"
+    },
+    "isRegistered": {
+      "type": "boolean",
+      "default": false
+    },
+    "enrollements": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::enrollement.enrollement",
+      "mappedBy": "student"
+    }
+  }
+}
